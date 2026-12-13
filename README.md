@@ -14,6 +14,16 @@ react to every hit and explosion in the game you're playing.
 LaunchCade VR plays the games with FinalBurn Neo. It includes no games:
 you bring your own FinalBurn Neo ROM set.
 
+<p align="center">
+  <img src="media/shmups-shelf.jpg" width="100%" alt="The cab in its hall: the SHMUPS shelf on the screen, Deathsmiles MegaBlack Label's flyer and snap beside it">
+</p>
+<p align="center">
+  <img src="media/deathsmiles.jpg" width="49%" alt="Deathsmiles MegaBlack Label being played, lasers across the hall">
+  <img src="media/light-gun.jpg" width="49%" alt="Alien 3: The Gun with a light gun in hand">
+  <img src="media/wheel-outrun.jpg" width="49%" alt="Out Run with the steering wheel on the deck">
+  <img src="media/wheel-shelf.jpg" width="49%" alt="The WHEEL shelf with Chase H.Q., its flyer and snap">
+</p>
+
 ## What it does
 
 - **The cabinet**: a full-size cab with a lit marquee, a working stick
@@ -53,7 +63,10 @@ you bring your own FinalBurn Neo ROM set.
 - A PC VR headset, connected through Virtual Desktop, Quest Link / Air
   Link, or SteamVR. Developed and tested on Quest 3 over Virtual
   Desktop.
-- Your own ROMs as FinalBurn Neo zips (a current FinalBurn Neo set).
+- Your own ROMs as FinalBurn Neo zips. LaunchCade VR 1.0.0 ships
+  **FinalBurn Neo v1.0.0.03 (December 2026)**, so a set made for that
+  version matches best. Most zips from nearby versions work too; setup
+  checks every zip and lists any that won't start, and why.
 - Optional: a gamepad, an art pack (Flyers, Snap and Marquees folders
   of PNGs named by game), a RetroAchievements account.
 
@@ -67,10 +80,20 @@ tile in VR, and **CAB > HELP** lists every control.
 Installing a newer version over the old one keeps your settings,
 scores and favourites.
 
+To check your download is the real one: the installer's SHA-256 is
+`0786f4cb4e64e1fcb624b74cbdb6200dcde28e991d1ba3c63c2b4f2ed5b0cc35`
+(also shown on the release page). In PowerShell:
+`Get-FileHash .\LaunchCade_VR_Setup_1.0.0.exe`.
+<!-- VIRUSTOTAL: after uploading the installer at virustotal.com, add:
+[VirusTotal scan](https://www.virustotal.com/gui/file/0786f4cb4e64e1fcb624b74cbdb6200dcde28e991d1ba3c63c2b4f2ed5b0cc35)
+-->
+
 ## Bugs and feedback
 
 Found something broken, or something that confused you? Open an
-issue here: https://github.com/SibioJak/launchcade-vr/issues.
+issue here: https://github.com/SibioJak/launchcade-vr/issues
+(**New issue**, then **Bug report** or **Idea**: a short form asks for
+what helps).
 That's the fastest way to reach the developer, and it keeps every
 report in one place.
 

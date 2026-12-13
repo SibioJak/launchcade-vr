@@ -1,0 +1,59 @@
+name: Bug report
+description: Something broken, or something that confused you
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A sentence or two per box is plenty.
+        Please don't ask for or share ROMs or links to them: those issues get closed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Which game?
+      description: Its name or its zip name (like sf2.zip). Leave empty if it isn't about one game.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - In VR, in the menu
+        - In VR, while playing
+        - In setup, on the PC screen
+        - Installing or starting
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: headset
+    attributes:
+      label: Headset and how it's connected
+      placeholder: e.g. Quest 3 over Virtual Desktop, Quest 2 over Air Link, Index on SteamVR
+    validations:
+      required: true
+  - type: input
+    id: controls
+    attributes:
+      label: What you were playing with
+      placeholder: e.g. Quest controllers, an Xbox pad, a keyboard
+  - type: input
+    id: version
+    attributes:
+      label: LaunchCade VR version
+      description: Shown at the top of setup, next to the name.
+      placeholder: "1.0.0"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Drag `godot.log` into this box. To find it, paste this into the File Explorer address bar:
+        `%APPDATA%\Godot\app_userdata\LaunchCade VR\logs`
+        Screenshots can go here too.
