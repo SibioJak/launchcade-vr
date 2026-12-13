@@ -18,10 +18,10 @@ you bring your own FinalBurn Neo ROM set.
   <img src="media/shmups-shelf.jpg" width="100%" alt="The cab in its hall: the SHMUPS shelf on the screen, Deathsmiles MegaBlack Label's flyer and snap beside it">
 </p>
 <p align="center">
+  <img src="media/tate-dodonpachi.jpg" width="49%" alt="DoDonPachi Dai-Fukkatsu Black Label on the monitor turned to tate, its RetroAchievements leaderboard on the cab">
   <img src="media/deathsmiles.jpg" width="49%" alt="Deathsmiles MegaBlack Label being played, lasers across the hall">
   <img src="media/light-gun.jpg" width="49%" alt="Alien 3: The Gun with a light gun in hand">
   <img src="media/wheel-outrun.jpg" width="49%" alt="Out Run with the steering wheel on the deck">
-  <img src="media/wheel-shelf.jpg" width="49%" alt="The WHEEL shelf with Chase H.Q., its flyer and snap">
 </p>
 
 ## What it does
